@@ -1,0 +1,82 @@
+.lamp {
+    position : relative;
+    margin: 0 auto;
+    width: 0.7rem;
+    height: 10rem;
+    background-image: 
+    linear-gradient(#000000b3 , #000000b3),
+    linear-gradient(#000000b3 , #000000b3),
+    linear-gradient(#000000b3 , #000000b3);
+    background-repeat: no-repeat;
+    background-size: 
+    0.15rem 8rem ,
+    0.4rem 0.8rem,
+    0.7rem 2rem;
+
+    background-position: 
+    50% 0,
+    0.18rem 8rem,
+    0 8.8rem;
+}
+
+.lamp::before,
+.lamp::after{
+    content: "";
+    position: absolute;
+}
+
+.lamp::before{
+    left: -1.65rem;
+    bottom: -4rem;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background: #b3aeae08;
+    box-shadow: inset 2px -2px 10px #97939312;
+    transition: all 0.95s;
+}
+
+.light,
+.light::before{
+    position: absolute;
+}
+
+.light{
+    top: 10.05rem;
+    left: 0.3rem;
+    width: 0;
+    height: 1.5rem;
+    border-right: 0.2rem solid #cec6c60d; 
+}
+
+.light::before{
+    content: "";
+    top: 1.5em;
+    left: -0.55rem;
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    border: 0.2rem solid #ebe3e30d;
+    box-shadow: 0px 0px 50px #e6e0e000;
+}
+
+.switch {
+    position: absolute;
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    top: 10.5rem;
+    right: 49%;
+    z-index: 2;
+    appearance: none ;
+}
+
+input:checked ~ .lamp::before {
+    background: #faf4dc;
+    box-shadow: 
+      0px 2px 10px #f1e254,
+      0px 50px 50px #e2d87899,
+      0px 80px 80px #f5be3399,
+      0px 80px 140px #e4af2966;
+}
+
