@@ -1,4 +1,4 @@
-# My Projects - React
+# Modern web development practices
 
 A collection of React-based projects showcasing modern web development practices.
 
